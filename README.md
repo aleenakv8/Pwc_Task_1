@@ -44,7 +44,7 @@ The dashboard tracks the following key performance indicators (KPIs):
 
 The interactive Power BI dashboard is available in this repository.
 
-**File:** `Call-Centre-Trends.pbix`
+**File:** `call_center_tread_pwc.pbix`
 
 Download the `.pbix` file and open it using Microsoft Power BI Desktop to explore the dashboard.
 
