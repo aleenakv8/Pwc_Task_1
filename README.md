@@ -7,19 +7,24 @@ This project focuses on analysing PhoneNow's call centre operations by tracking 
 The dashboard helps management monitor operational efficiency, identify performance trends, and gain insights into customer service quality.
 
 ## Tools & Technologies
-- Power BI – Dashboard development and data visualization
-- Power Query – Data cleaning and transformation
-- DAX – Measures and calculations
-- Microsoft Excel – Dataset management
+
+- **Power BI** – Dashboard development and data visualization
+- **Power Query** – Data cleaning and transformation
+- **DAX** – Measures and calculations
+- **Microsoft Excel** – Dataset management
 
 ## Dataset
-- 5,000 call records
-- Reporting period: January–March 2021
-- 10 columns covering call details, agents, topics, response times, resolutions, and satisfaction ratings.
+
+- **Total Records:** 5,000 call records
+- **Reporting Period:** January–March 2021
+- **Total Columns:** 10
+- **Source:** PwC Switzerland Virtual Case Experience dataset
+
+The dataset contains call details, agent information, call topics, response times, resolution status, and customer satisfaction ratings.
 
 ## Dashboard Analysis
 
-The dashboard focuses on the following key performance indicators (KPIs):
+The dashboard tracks the following key performance indicators (KPIs):
 
 - Total Calls
 - Answered Calls
@@ -30,10 +35,18 @@ The dashboard focuses on the following key performance indicators (KPIs):
 
 ## Key Analysis Areas
 
-- Call Centre Overview: Overall call volume and operational performance.
-- Agent Performance: Comparison of individual agents based on answered calls, resolution rates, and customer satisfaction.
-- Customer Satisfaction: Analysis of customer feedback and satisfaction ratings.
-- Call Trends: Understanding call patterns and operational trends.
+- **Call Centre Overview:** Overall call volume and operational performance.
+- **Agent Performance:** Comparison of individual agents based on answered calls, resolution rates, and customer satisfaction.
+- **Customer Satisfaction:** Analysis of customer feedback and satisfaction ratings.
+- **Call Trends:** Understanding call patterns and operational trends.
+
+## Power BI Dashboard File
+
+The interactive Power BI dashboard is available in this repository.
+
+**File:** `Call-Centre-Trends.pbix`
+
+Download the `.pbix` file and open it using Microsoft Power BI Desktop to explore the dashboard.
 
 ## Project Deliverables
 
@@ -52,4 +65,6 @@ The dashboard focuses on the following key performance indicators (KPIs):
 
 ## Project Context
 
-Program: PwC Switzerland Power BI Virtual Case Experience
+- **Program:** PwC Switzerland Power BI Virtual Case Experience
+- **Platform:** Forage
+- **Task:** Task 1 – Call Centre Trends
